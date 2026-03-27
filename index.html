@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Shiv Diagnostic Lab Sonipat</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+
+<body class="bg-slate-100">
+
+<!-- HEADER -->
+
+<div class="bg-blue-700 text-white p-4 flex justify-between items-center">
+
+<div class="flex items-center gap-3">
+<img src="logo.png" class="w-12 h-12">
+<h1 class="text-xl font-bold">Shiv Diagnostic Lab</h1>
+</div>
+
+<div class="flex gap-4">
+<a href="tel:8053261958" class="bg-white text-blue-700 px-4 py-2 rounded">Call</a>
+<a href="https://wa.me/919671925725" class="bg-green-500 px-4 py-2 rounded">WhatsApp</a>
+</div>
+
+</div>
+
+<!-- HERO -->
+
+<div class="text-center py-12 bg-white">
+
+<h2 class="text-4xl font-bold mb-4">Accurate Blood Tests in Sonipat</h2>
+
+<p class="mb-6">Fast Reports • Home Collection • Affordable Price</p>
+
+<a href="#booking" class="bg-blue-700 text-white px-6 py-3 rounded">Book Test</a>
+
+</div>
+
+<!-- FULL BODY PACKAGE -->
+
+<div class="p-10">
+
+<h2 class="text-3xl font-bold text-center mb-6">Full Body Health Checkup</h2>
+
+<div class="bg-white p-6 rounded shadow max-w-3xl mx-auto">
+
+<ul class="list-disc ml-6 space-y-2">
+
+<li><b>CBC</b> → infection & anemia check</li>
+<li><b>LFT</b> → liver health</li>
+<li><b>KFT</b> → kidney function</li>
+<li><b>TFT</b> → thyroid problem</li>
+<li><b>HbA1c</b> → 3 month sugar level</li>
+<li><b>Iron</b> → weakness / anemia</li>
+<li><b>Lipid Profile</b> → heart risk</li>
+<li><b>Vitamin D</b> → bone strength</li>
+<li><b>Vitamin B12</b> → nerve & energy</li>
+<li><b>Sugar Fasting</b> → diabetes screening</li>
+
+</ul>
+
+</div>
+
+</div>
+
+<!-- ALL TESTS -->
+
+<div class="p-10 bg-slate-200">
+
+<h2 class="text-3xl font-bold text-center mb-8">Available Tests</h2>
+
+<div class="grid md:grid-cols-3 gap-6">
+
+<div class="bg-white p-5 rounded shadow">CBC Test</div>
+<div class="bg-white p-5 rounded shadow">LFT Test</div>
+<div class="bg-white p-5 rounded shadow">KFT Test</div>
+<div class="bg-white p-5 rounded shadow">Lipid Profile</div>
+<div class="bg-white p-5 rounded shadow">Thyroid Test</div>
+<div class="bg-white p-5 rounded shadow">Vitamin Tests</div>
+<div class="bg-white p-5 rounded shadow">Sugar Test</div>
+<div class="bg-white p-5 rounded shadow">Typhoid Test</div>
+<div class="bg-white p-5 rounded shadow">Urine Test</div>
+
+</div>
+
+</div>
+
+<!-- BOOKING -->
+
+<div id="booking" class="p-10">
+
+<h2 class="text-3xl font-bold text-center mb-6">Book Test</h2>
+
+<form id="bookingForm" class="bg-white p-6 rounded shadow max-w-md mx-auto space-y-4">
+
+<input type="text" id="name" placeholder="Patient Name" class="border p-3 w-full" required>
+<input type="text" id="phone" placeholder="Mobile Number" class="border p-3 w-full" required>
+<select id="test" class="border p-3 w-full" required>
+
+<option value="">Select Test</option>
+
+<option>Full Body Checkup</option>
+<option>CBC</option>
+<option>Sugar Test</option>
+<option>Lipid Profile</option>
+<option>Thyroid</option>
+<option>LFT</option>
+<option>KFT</option>
+<option>Urine Test</option>
+<option>Typhoid</option>
+
+<option>I Don't Know Test</option>
+
+</select>
+
+<button class="bg-green-600 text-white p-3 w-full rounded">
+Book on WhatsApp
+</button>
+
+</form>
+
+</div>
+
+
+
+<!-- CONTACT -->
+
+<div class="bg-blue-900 text-white p-8 text-center">
+
+<p>📍 Sector 23, Mehlana Rd, Sonipat Haryana</p>
+<p>📞 8053261958</p>
+
+<a href="https://www.instagram.com/shiv_diagnostic_lab_sonipat?igsh=bDNtcjA4MmlyZHlk" 
+class="underline">
+Instagram Page </a>
+
+</div>
+
+<script>
+
+function book(e){
+e.preventDefault()
+alert("Booking Submitted ✅ We will call you")
+}
+
+function download(){
+let id=document.getElementById("rep").value
+alert("Report Downloading for ID: "+id)
+}
+
+</script>
+<script>
+
+document.getElementById("bookingForm").addEventListener("submit", function(e){
+e.preventDefault();
+
+let name = document.getElementById("name").value;
+let phone = document.getElementById("phone").value;
+let test = document.getElementById("test").value;
+
+let message = `Hello Shiv Diagnostic,%0AName: ${name}%0APhone: ${phone}%0ATest: ${test}`;
+
+let whatsapp = "https://wa.me/919671925725?text=" + message;
+
+window.open(whatsapp, "_blank");
+
+});
+
+</script>
+</body>
+</html>
